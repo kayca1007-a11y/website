@@ -34,10 +34,8 @@ body {
 }
 
 .head {
-  background-color: #f4f4f4;
+  background-color: #f7f7f4;
   padding: 20px;
-  border-radius: 8px;
-  border: 1px solid black;
   flex: 1 1 auto;
   min-width: 0;
 }
