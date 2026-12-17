@@ -1,11 +1,17 @@
-const button = document.querySelector("#action-btn");
-const statusText = document.querySelector("#status");
+function displayTodaysDate(elementId = "current-date") {
+  const target = document.getElementById(elementId);
+  if (!target) return;
 
-let toggled = false;
+  const today = new Date();
+  const formattedDate = today
+    .toLocaleDateString("en-US", {
+      weekday: "long",
+      month: "long",
+      day: "numeric",
+    })
+    .toUpperCase();
 
-button.addEventListener("click", () => {
-  toggled = !toggled;
-  statusText.textContent = toggled
-    ? "JavaScript updated this text at " + new Date().toLocaleTimeString()
-    : "Click the button to test JavaScript.";
-});
+  target.textContent = formattedDate;
+}
+
+displayTodaysDate();
