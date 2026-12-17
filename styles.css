@@ -114,18 +114,6 @@ body {
     flex: 1; /* Makes each column grow equally to fill the row */
   }
 
-  /* Hero Layout (Split) */
-.hero {
-  padding: 5.5rem 0 6.5rem;
-}
-
-.hero-split {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 2rem;
-}
-
 .hero-left {
   flex: 1 1 auto;
   min-width: 0;
@@ -225,22 +213,9 @@ body {
   font-style: italic;
   font-family: var(--font-serif);
 }
-
-/* Responsive Handling */
-@media (max-width: 680px) {
-  .hero-split {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 2.5rem;
-  }
-
   .countdown-card {
     width: 100%;
     max-width: 100%;
-  }
-
-  .hero {
-    padding: 3.5rem 0 4rem;
   }
 }
 }
