@@ -15,14 +15,16 @@ function displayTodaysDate(elementId = "current-date") {
 }
 
 function getGreeting(elementId = "greeting") {
-
    const target = document.getElementById(elementId);
-  
    const date = new Date()
-    const hour = date.getHours()
-    if (hour < 12) return "Good morning, Kaylee"
-    if (hour < 17) return "Good afternoon, Kaylee"
-    return "Good evening, Kaylee"
+   const hour = date.getHours()
+  var greeting = " "
+  
+    if (hour < 12) greeting = "Good morning, Kaylee"
+    if (hour < 17) greeting = "Good afternoon, Kaylee"
+    greeting = "Good evening, Kaylee"
+
+  target.textContent = greeting;
 }
 
 getGreeting();
