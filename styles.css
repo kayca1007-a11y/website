@@ -138,6 +138,7 @@ body {
   padding: 1.25rem 1.75rem;
   box-shadow: 0 4px 16px rgba(45, 42, 38, 0.02);
   min-width: 320px;
+  flex: 0 1 380px;
   max-width: 380px;
 }
 
