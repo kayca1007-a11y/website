@@ -29,12 +29,15 @@ body {
 /* Top Bar */
 .top-bar {
   display: flex;
+  flex: 1 1 
   justify-content: space-between;
   align-items: center;
   padding-bottom: 1.5rem;
   font-size: 0.95rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
+  flex-direction: column;
+  flex: 1 1 auto;
 }
 
 /* Hairline Dividers */
@@ -83,12 +86,6 @@ body {
   line-height: 1.15;
 }
 
-  .top-bar {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.4rem;
-    font-size: 0.85rem;
-  }
 
   .main-nav {
     flex-wrap: wrap;
