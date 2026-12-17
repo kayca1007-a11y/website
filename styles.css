@@ -101,14 +101,16 @@ body {
     gap: 1rem 1.25rem;
   }
   
-  .grid-container {
-    display: flex;
-    gap: 20px;
-  }
-  .column {
-    flex: 1 2 ; /* Makes each column grow equally to fill the row */
-  }
-
+.grid-container {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 20px;
+    }
+    .column {
+      background-color: #f4f4f4;
+      padding: 20px;
+      border-radius: 8px;
+    }
 .hero-left {
   flex: 1 1 auto;
   min-width: 0;
