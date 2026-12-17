@@ -136,8 +136,8 @@ body {
   border-radius: 20px;
   padding: 1.25rem 1.75rem;
   box-shadow: 0 4px 16px rgba(45, 42, 38, 0.02);
-  flex: 0 1 380px;
-  max-width: 380px;
+  flex: 0 1 340px;
+  max-width: 340px;
 }
 
 /* Circle Progress with SVG */
@@ -223,7 +223,7 @@ body {
 }
 
 /* Responsive Handling */
-@media (max-width: 768px) {
+@media (max-width: 680px) {
   .hero-split {
     flex-direction: column;
     align-items: flex-start;
