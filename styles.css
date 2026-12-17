@@ -105,6 +105,14 @@ body {
     flex-wrap: wrap;
     gap: 1rem 1.25rem;
   }
+  
+  .flex-container {
+    display: flex;
+    gap: 20px;
+  }
+  .column {
+    flex: 1; /* Makes each column grow equally to fill the row */
+  }
 
   .hero {
     padding: 3.5rem 0 4rem;
