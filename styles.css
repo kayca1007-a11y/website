@@ -83,12 +83,6 @@ body {
   line-height: 1.15;
 }
 
-/* Responsive adjustments */
-@media (max-width: 640px) {
-  .page {
-    padding: 1.5rem 1.25rem;
-  }
-
   .top-bar {
     flex-direction: column;
     align-items: flex-start;
