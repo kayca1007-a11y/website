@@ -96,6 +96,7 @@ body {
       display: grid;
       grid-template-columns: 2fr 1fr;
       gap: 20px;
+    padding-top: 30;
     }
   
 .column {
