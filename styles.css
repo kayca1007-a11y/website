@@ -109,6 +109,136 @@ body {
   .hero {
     padding: 3.5rem 0 4rem;
   }
+
+  /* Hero Layout (Split) */
+.hero {
+  padding: 5.5rem 0 6.5rem;
+}
+
+.hero-split {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+/* Countdown Card */
+.countdown-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  background-color: #fcfbfa;
+  border: 1px solid #efebe5;
+  border-radius: 20px;
+  padding: 1.25rem 1.75rem;
+  box-shadow: 0 4px 16px rgba(45, 42, 38, 0.02);
+  min-width: 320px;
+  max-width: 380px;
+}
+
+/* Circle Progress with SVG */
+.circle-progress {
+  position: relative;
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+}
+
+.circle-progress svg {
+  transform: rotate(-90deg); /* Start progress from the top */
+}
+
+.circle-progress circle {
+  fill: none;
+  stroke-width: 2.5;
+}
+
+.circle-progress .ring-bg {
+  stroke: #efebe5; /* Soft background ring */
+}
+
+.circle-progress .ring-fill {
+  stroke: #a88a75; /* Warm terracotta progress stroke */
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.8s ease;
+}
+
+/* Text inside the Circle */
+.circle-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  line-height: 1.1;
+}
+
+.days-num {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.days-text {
+  font-size: 0.55rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Countdown Typography */
+.countdown-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.countdown-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.countdown-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 400;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.countdown-title em {
+  font-style: italic;
+  font-family: var(--font-serif);
+}
+
+/* Responsive Handling */
+@media (max-width: 768px) {
+  .hero-split {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2.5rem;
+  }
+
+  .countdown-card {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero {
+    padding: 3.5rem 0 4rem;
+  }
+}
 }
 ```[cite: 1]
 
