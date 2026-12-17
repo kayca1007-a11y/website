@@ -67,11 +67,6 @@ body {
   color: var(--text);
 }
 
-/* Hero / Greeting */
-.hero {
-  padding: 5.5rem 0 6.5rem;
-}
-
 .week-label {
   font-size: 0.68rem;
   letter-spacing: 0.08em;
@@ -111,7 +106,7 @@ body {
     gap: 20px;
   }
   .column {
-    flex: 1; /* Makes each column grow equally to fill the row */
+    flex: 1 2 ; /* Makes each column grow equally to fill the row */
   }
 
 .hero-left {
