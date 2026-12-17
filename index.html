@@ -3,15 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Starter Page</title>
+  <title>Life Planner 2027</title>
+  <!-- Editorial Serif Fonts matching the screenshot -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <main class="container">
-    <h1>Hello, World</h1>
-    <p id="status">Click the button to test JavaScript.</p>
-    <button id="action-btn" type="button">Toggle Message</button>
-  </main>
+  <div class="page">
+    <!-- Top Header Bar -->
+    <header class="site-header">
+      <div class="top-bar">
+        <span class="brand">LIFE PLANNER 2027</span>
+        <span class="current-date" id="current-date">THURSDAY, DECEMBER 17</span>
+      </div>
+
+      <hr class="divider" />
+
+      <!-- Centered Navigation -->
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">HOME</a>
+        <a href="#overview" class="nav-link">OVERVIEW</a>
+        <a href="#services" class="nav-link">SERVICES</a>
+        <a href="#about" class="nav-link">ABOUT</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+      </nav>
+    </header>
+
+    <!-- Hero / Greeting Section -->
+    <main class="hero">
+      <p class="week-label" id="week-label">WEEK 51 OUT OF 56</p>
+      <h1 class="greeting" id="greeting">Good morning, Kaylee</h1>
+    </main>
+
+    <hr class="divider divider-bottom" />
+  </div>
 
   <script src="app.js"></script>
 </body>
