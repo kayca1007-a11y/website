@@ -1,55 +1,120 @@
 :root {
-  --bg: #f6f5f2;
-  --surface: #ffffff;
-  --text: #1c1b18;
-  --muted: #5c5952;
-  --accent: #2563eb;
-  --radius: 12px;
+  --bg: #f7f7f4;
+  --text: #34403e;
+  --text-muted: #586361;
+  --border: #e5e5e0;
+  --font-serif: "Newsreader", "Libre Baskerville", Georgia, serif;
 }
 
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
   min-height: 100vh;
-  display: grid;
-  place-items: center;
-  font-family: system-ui, -apple-system, sans-serif;
-  background: var(--bg);
+}
+
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.25rem 2.5rem;
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 1.5rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Hairline Dividers */
+.divider {
+  border: 0;
+  border-top: 1px solid var(--border);
+  width: 100%;
+}
+
+/* Centered Navigation */
+.main-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 1.15rem 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
   color: var(--text);
 }
 
-.container {
-  width: min(92vw, 460px);
-  padding: 2rem;
-  background: var(--surface);
-  border-radius: var(--radius);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+/* Hero / Greeting */
+.hero {
+  padding: 5.5rem 0 6.5rem;
 }
 
-h1 {
-  margin-top: 0;
-  font-size: 1.75rem;
+.week-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.55rem;
 }
 
-p {
-  color: var(--muted);
-  line-height: 1.5;
+.greeting {
+  font-size: clamp(2.1rem, 4vw, 2.75rem);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--text);
+  line-height: 1.15;
 }
 
-button {
-  margin-top: 0.75rem;
-  padding: 0.65rem 1.1rem;
-  border: 0;
-  border-radius: 8px;
-  background: var(--accent);
-  color: #fff;
-  font-size: 0.95rem;
-  cursor: pointer;
-}
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .page {
+    padding: 1.5rem 1.25rem;
+  }
 
-button:hover {
-  opacity: 0.92;
+  .top-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+    gap: 1rem 1.25rem;
+  }
+
+  .hero {
+    padding: 3.5rem 0 4rem;
+  }
 }
+```[cite: 1]
+
+### Key Styling Choices
+* **Color Palette:** A soft off-white background paired with muted slate-green ink and hairline borders so the page feels calm and editorial rather than stark white[cite: 1].
+* **Typography & Hierarchy:** Editorial serifs with tracked-out uppercase labels for the header, nav, and week counter, contrasted against a larger italic greeting[cite: 1].
+* **Layout & Responsiveness:** A `1120px` centered wrapper with flexbox alignment for the top bar and nav links, collapsing cleanly into a single-column stack under `640px`.
+
+Do you want to tweak any of the colors, font sizes, or spacing, or add styles for sections below the line?
