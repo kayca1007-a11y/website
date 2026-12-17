@@ -28,14 +28,16 @@ body {
 
 /* Top Bar */
 .top-bar {
-    display: grid;
-      grid-template-columns: 2fr 1fr;
-      gap: 20px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
 }
 
 .head {
+  background-color: #f4f4f4;
   padding: 20px;
   border-radius: 8px;
+  border: 1px solid black;
   flex: 1 1 auto;
   min-width: 0;
 }
